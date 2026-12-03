@@ -1,4 +1,4 @@
-# Diabetes FBS Trend Analysis Using Semi-Parametric Mixed Models
+# A Semi-Parametric Mixed Model for Fasting Blood Sugar Trends.    
 
 ## Project Overview
 This project focuses on analyzing longitudinal Fasting Blood Sugar (FBS) measurements among diabetic patients to understand how blood sugar levels change over time.
